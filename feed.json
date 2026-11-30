@@ -29,5 +29,12 @@
       "time": 1795879556598
     }
   ],
-  "voucherIdentifier": "05ec9f22-a965-4246-adab-4e47f749b1f4"
+  "voucherIdentifier": "05ec9f22-a965-4246-adab-4e47f749b1f4",
+  "vip": {
+    "v": 1,
+    "iter": 120000,
+    "salt": "QGeVGx0kQigefm7\/haN3nA==",
+    "iv": "drMC0EW6RbDVaIdk",
+    "data": "zt\/qyP\/2MQSvKKeY6GrdCWvUmDYnhTVd2u+hYsOL"
+  }
 }
