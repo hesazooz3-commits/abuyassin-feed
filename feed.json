@@ -33,9 +33,9 @@
   "vip": {
     "v": 1,
     "iter": 120000,
-    "salt": "0UmGm8v3XnqLAUg3FAx3YA==",
-    "iv": "IrIhCWK9Z25jHyoj",
-    "data": "x\/ih7JOiSbG+0aw4jJRv35eS+DINiDXG015txMPj"
+    "salt": "2GF1\/JGEsPQ5Sbsg3dDWig==",
+    "iv": "fHqQqLEQSjrnkvPq",
+    "data": "Yk\/jv3dJHab\/uPnDi98mmoSBcae\/fY3oYdx1mggR"
   },
   "features": {
     "autofill": true,
