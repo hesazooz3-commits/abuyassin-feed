@@ -43,6 +43,16 @@
     "cards": true,
     "smartIp": true,
     "answerImport": true,
-    "zoo": true
-  }
+    "zoo": true,
+    "safeMode": false,
+    "updates": true
+  },
+  "blockedNames": [],
+  "blockedDeviceCodes": [],
+  "blockedIds": [],
+  "latestVersionCode": 0,
+  "latestVersionName": "",
+  "updateUrl": "",
+  "minVersionCode": 0,
+  "updateNotes": ""
 }
