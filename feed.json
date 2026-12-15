@@ -86,5 +86,8 @@
   "latestVersionName": "",
   "updateUrl": "",
   "minVersionCode": 0,
-  "updateNotes": ""
+  "updateNotes": "",
+  "telegram": {
+    "groupUrl": "https:\/\/t.me\/+Wt4bse7dqBhiNmZk"
+  }
 }
